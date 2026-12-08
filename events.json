@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "generated_utc": "2026-12-07T05:58:36.402129+00:00",
-    "total_events": 36,
+    "generated_utc": "2026-12-08T09:40:06.130896+00:00",
+    "total_events": 35,
     "timezone_display": "BKK (UTC+7)",
     "timezone_utc": "UTC",
-    "next_update": "2026-12-08T05:58:36.402139+00:00"
+    "next_update": "2026-12-09T09:40:06.130902+00:00"
   },
   "events": [
     {
@@ -237,17 +237,6 @@
       "actual": null,
       "source": "Federal Reserve (Hardcoded)",
       "timestamp_utc_ms": 1793752200000
-    },
-    {
-      "name": "Employment Report (NFP)",
-      "time_utc": "2026-12-07T17:30:00+00:00",
-      "time_bkk": "2026-12-08T00:30:00+07:00",
-      "impact": "High",
-      "forecast": null,
-      "previous": null,
-      "actual": null,
-      "source": "Hardcoded Schedule",
-      "timestamp_utc_ms": 1796664600000
     },
     {
       "name": "CPI Release",
