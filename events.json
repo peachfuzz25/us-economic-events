@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "generated_utc": "2026-12-12T13:31:29.163064+00:00",
-    "total_events": 35,
+    "generated_utc": "2026-12-13T11:29:38.893389+00:00",
+    "total_events": 34,
     "timezone_display": "BKK (UTC+7)",
     "timezone_utc": "UTC",
-    "next_update": "2026-12-13T13:31:29.163074+00:00"
+    "next_update": "2026-12-14T11:29:38.893392+00:00"
   },
   "events": [
     {
@@ -237,17 +237,6 @@
       "actual": null,
       "source": "Federal Reserve (Hardcoded)",
       "timestamp_utc_ms": 1793752200000
-    },
-    {
-      "name": "CPI Release",
-      "time_utc": "2026-12-12T17:30:00+00:00",
-      "time_bkk": "2026-12-13T00:30:00+07:00",
-      "impact": "High",
-      "forecast": null,
-      "previous": null,
-      "actual": null,
-      "source": "Hardcoded Schedule",
-      "timestamp_utc_ms": 1797096600000
     },
     {
       "name": "PPI Release",
