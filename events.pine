@@ -1,8 +1,8 @@
 // ===== Auto-Generated Event Arrays (DO NOT EDIT MANUALLY) =====
-// Generated: 2026-12-18T03:48:08.038140+00:00
-// Total Events: 32
+// Generated: 2026-12-19T03:43:31.306937+00:00
+// Total Events: 30
 
-var int EVENT_COUNT = 32
+var int EVENT_COUNT = 30
 var string[] event_names = array.new<string>(EVENT_COUNT)
 var int[] event_times_utc = array.new<int>(EVENT_COUNT)
 var string[] event_impact = array.new<string>(EVENT_COUNT)
@@ -177,58 +177,44 @@ array.set(event_impact, 23, "High")
 array.set(event_forecast, 23, "N/A")
 array.set(event_previous, 23, "N/A")
 
-// 24: Housing Starts - High - Hardcoded Schedule
-array.set(event_names, 24, "Housing Starts")
-array.set(event_times_utc, 24, timestamp("UTC", 2026, 12, 18, 17, 30))
-array.set(event_impact, 24, "High")
+// 24: Durable Goods Orders - Medium - Hardcoded Schedule
+array.set(event_names, 24, "Durable Goods Orders")
+array.set(event_times_utc, 24, timestamp("UTC", 2026, 12, 25, 17, 30))
+array.set(event_impact, 24, "Medium")
 array.set(event_forecast, 24, "N/A")
 array.set(event_previous, 24, "N/A")
 
-// 25: Building Permits - Medium - Hardcoded Schedule
-array.set(event_names, 25, "Building Permits")
-array.set(event_times_utc, 25, timestamp("UTC", 2026, 12, 18, 17, 30))
-array.set(event_impact, 25, "Medium")
+// 25: Existing Home Sales - High - Hardcoded Schedule
+array.set(event_names, 25, "Existing Home Sales")
+array.set(event_times_utc, 25, timestamp("UTC", 2026, 12, 25, 19, 0))
+array.set(event_impact, 25, "High")
 array.set(event_forecast, 25, "N/A")
 array.set(event_previous, 25, "N/A")
 
-// 26: Durable Goods Orders - Medium - Hardcoded Schedule
-array.set(event_names, 26, "Durable Goods Orders")
-array.set(event_times_utc, 26, timestamp("UTC", 2026, 12, 25, 17, 30))
+// 26: Personal Income - Medium - Hardcoded Schedule
+array.set(event_names, 26, "Personal Income")
+array.set(event_times_utc, 26, timestamp("UTC", 2026, 12, 27, 17, 30))
 array.set(event_impact, 26, "Medium")
 array.set(event_forecast, 26, "N/A")
 array.set(event_previous, 26, "N/A")
 
-// 27: Existing Home Sales - High - Hardcoded Schedule
-array.set(event_names, 27, "Existing Home Sales")
-array.set(event_times_utc, 27, timestamp("UTC", 2026, 12, 25, 19, 0))
+// 27: PCE Price Index - High - Hardcoded Schedule
+array.set(event_names, 27, "PCE Price Index")
+array.set(event_times_utc, 27, timestamp("UTC", 2026, 12, 27, 17, 30))
 array.set(event_impact, 27, "High")
 array.set(event_forecast, 27, "N/A")
 array.set(event_previous, 27, "N/A")
 
-// 28: Personal Income - Medium - Hardcoded Schedule
-array.set(event_names, 28, "Personal Income")
-array.set(event_times_utc, 28, timestamp("UTC", 2026, 12, 27, 17, 30))
+// 28: Personal Spending - Medium - Hardcoded Schedule
+array.set(event_names, 28, "Personal Spending")
+array.set(event_times_utc, 28, timestamp("UTC", 2026, 12, 27, 18, 30))
 array.set(event_impact, 28, "Medium")
 array.set(event_forecast, 28, "N/A")
 array.set(event_previous, 28, "N/A")
 
-// 29: PCE Price Index - High - Hardcoded Schedule
-array.set(event_names, 29, "PCE Price Index")
-array.set(event_times_utc, 29, timestamp("UTC", 2026, 12, 27, 17, 30))
-array.set(event_impact, 29, "High")
+// 29: New Home Sales - Medium - Hardcoded Schedule
+array.set(event_names, 29, "New Home Sales")
+array.set(event_times_utc, 29, timestamp("UTC", 2026, 12, 28, 19, 0))
+array.set(event_impact, 29, "Medium")
 array.set(event_forecast, 29, "N/A")
 array.set(event_previous, 29, "N/A")
-
-// 30: Personal Spending - Medium - Hardcoded Schedule
-array.set(event_names, 30, "Personal Spending")
-array.set(event_times_utc, 30, timestamp("UTC", 2026, 12, 27, 18, 30))
-array.set(event_impact, 30, "Medium")
-array.set(event_forecast, 30, "N/A")
-array.set(event_previous, 30, "N/A")
-
-// 31: New Home Sales - Medium - Hardcoded Schedule
-array.set(event_names, 31, "New Home Sales")
-array.set(event_times_utc, 31, timestamp("UTC", 2026, 12, 28, 19, 0))
-array.set(event_impact, 31, "Medium")
-array.set(event_forecast, 31, "N/A")
-array.set(event_previous, 31, "N/A")
