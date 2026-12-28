@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "generated_utc": "2026-12-27T04:05:41.676379+00:00",
-    "total_events": 28,
+    "generated_utc": "2026-12-28T04:35:20.142881+00:00",
+    "total_events": 25,
     "timezone_display": "BKK (UTC+7)",
     "timezone_utc": "UTC",
-    "next_update": "2026-12-28T04:05:41.676410+00:00"
+    "next_update": "2026-12-29T04:35:20.142886+00:00"
   },
   "events": [
     {
@@ -270,39 +270,6 @@
       "actual": null,
       "source": "Federal Reserve (Hardcoded)",
       "timestamp_utc_ms": 1797381000000
-    },
-    {
-      "name": "Personal Income",
-      "time_utc": "2026-12-27T17:30:00+00:00",
-      "time_bkk": "2026-12-28T00:30:00+07:00",
-      "impact": "Medium",
-      "forecast": null,
-      "previous": null,
-      "actual": null,
-      "source": "Hardcoded Schedule",
-      "timestamp_utc_ms": 1798392600000
-    },
-    {
-      "name": "PCE Price Index",
-      "time_utc": "2026-12-27T17:30:00+00:00",
-      "time_bkk": "2026-12-28T00:30:00+07:00",
-      "impact": "High",
-      "forecast": null,
-      "previous": null,
-      "actual": null,
-      "source": "Hardcoded Schedule",
-      "timestamp_utc_ms": 1798392600000
-    },
-    {
-      "name": "Personal Spending",
-      "time_utc": "2026-12-27T18:30:00+00:00",
-      "time_bkk": "2026-12-28T01:30:00+07:00",
-      "impact": "Medium",
-      "forecast": null,
-      "previous": null,
-      "actual": null,
-      "source": "Hardcoded Schedule",
-      "timestamp_utc_ms": 1798396200000
     },
     {
       "name": "New Home Sales",
