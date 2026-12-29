@@ -1,8 +1,8 @@
 // ===== Auto-Generated Event Arrays (DO NOT EDIT MANUALLY) =====
-// Generated: 2026-12-28T04:35:20.142773+00:00
-// Total Events: 25
+// Generated: 2026-12-29T05:47:11.051443+00:00
+// Total Events: 24
 
-var int EVENT_COUNT = 25
+var int EVENT_COUNT = 24
 var string[] event_names = array.new<string>(EVENT_COUNT)
 var int[] event_times_utc = array.new<int>(EVENT_COUNT)
 var string[] event_impact = array.new<string>(EVENT_COUNT)
@@ -176,10 +176,3 @@ array.set(event_times_utc, 23, timestamp("UTC", 2026, 12, 16, 0, 30))
 array.set(event_impact, 23, "High")
 array.set(event_forecast, 23, "N/A")
 array.set(event_previous, 23, "N/A")
-
-// 24: New Home Sales - Medium - Hardcoded Schedule
-array.set(event_names, 24, "New Home Sales")
-array.set(event_times_utc, 24, timestamp("UTC", 2026, 12, 28, 19, 0))
-array.set(event_impact, 24, "Medium")
-array.set(event_forecast, 24, "N/A")
-array.set(event_previous, 24, "N/A")
